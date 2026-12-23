@@ -1,0 +1,174 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RivetCRM helps Dubai real estate brokerages manage listings, clients, follow-ups, and commissions.">
+  <link rel="icon" href="brand-lockup.png" type="image/png">
+  <meta name="theme-color" content="#fe6501">
+  <link rel="canonical" href="https://rivet-crm.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RivetCRM">
+  <meta property="og:title" content="RivetCRM | Real Estate CRM for Dubai Agents &amp; Brokerages">
+  <meta property="og:description" content="RivetCRM helps Dubai real estate brokerages manage listings, clients, follow-ups, and commissions.">
+  <meta property="og:url" content="https://rivet-crm.com/">
+  <meta name="twitter:card" content="summary">
+  <title>RivetCRM | Real Estate CRM for Dubai Agents &amp; Brokerages</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261023-1">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="RivetCRM home"><img class="brand-lockup" src="brand-lockup.png" alt="RivetCRM" width="760" height="310"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><b>Menu</b></button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="#how-it-works">How it works</a><a href="#engine">Features</a><a href="#integrations">Integrations</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+      <span class="auth-divider" aria-hidden="true"></span><a class="sign-in" href="https://real-estate-crm-bqev.onrender.com/login">Sign in</a><a class="nav-cta" href="https://real-estate-crm-bqev.onrender.com/signup">Start free <span aria-hidden="true">&rarr;</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-frame">
+      <div class="hero-copy">
+        <p class="kicker"><span class="signal"></span> Real estate CRM · Dubai</p>
+        <h1>Stop losing leads between <span class="accent">messages and spreadsheets.</span></h1>
+        <p class="hero-lede">RivetCRM puts every lead, listing, and deal in one pipeline for Dubai agents and brokerages. Free for solo agents.</p>
+        <div class="metrics"><div><strong>Free</strong><span>for solo agents</span></div><div><strong>Dubai</strong><span>based in Business Bay</span></div></div>
+        <div class="hero-actions"><a class="button button-dark" href="https://real-estate-crm-bqev.onrender.com/signup">Start free <span aria-hidden="true">&rarr;</span></a><a class="underlink" href="#how-it-works">See how it works <span aria-hidden="true">&darr;</span></a></div>
+      </div>
+      <div class="hero-board" aria-label="RivetCRM pipeline dashboard preview">
+        <div class="board-top"><span>RIVET / PIPELINE</span><span class="live">Illustrative preview</span></div>
+        <div class="board-title"><span>This month</span><span class="mono">SAMPLE LEADS</span></div>
+        <div class="board-columns">
+          <div><small>NEW LEADS</small><article><b>Aisha Rahman</b><span>Dubai Marina · 2 bed</span><em>Source: Website</em></article><article><b>Omar Khalid</b><span>Jumeirah · 3 bed</span><em>Source: Referral</em></article></div>
+          <div><small>FOLLOW-UP</small><article class="selected"><b>Layla Nasser</b><span>Downtown · Viewing</span><em>Call today</em></article><article><b>Hassan Ali</b><span>Business Bay · Offer</span><em>Offer sent</em></article></div>
+          <div><small>IN PROGRESS</small><article><b>Maya Noor</b><span>Dubai Creek · 2 bed</span><em>Documents due</em></article><div class="empty-slot">Next step: follow up</div></div>
+        </div>
+        <div class="board-foot"><span>ILLUSTRATIVE LEAD DATA</span><span>LEADS · LISTINGS · DEALS</span></div>
+      </div>
+    </section>
+
+    <section class="manifesto section-frame"><h2>One pipeline instead of <span class="accent">spreadsheets and group chats.</span></h2><p class="manifesto-copy">Give every lead and listing a clear next step. Agents can see what needs attention and keep the brokerage up to date.</p></section>
+
+    <section class="feature-section section-frame" id="engine">
+      <div class="section-heading"><a class="underlink" href="#integrations">See all features <span aria-hidden="true">&nearr;</span></a></div>
+      <div class="feature-grid">
+        <article><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></span><h3>Listing pipeline</h3><p>Move each listing from prospect to viewing, offer, and closing. See what needs attention today.</p></article>
+        <article><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16M7 7l10 10M17 7 7 17"/></svg></span><h3>Client timeline</h3><p>Keep every call, viewing, offer, and contract in one timeline. No lead is forgotten when an agent is busy or leaves.</p></article>
+        <article><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M7 15l4-4 3 2 5-7"/></svg></span><h3>Commission analytics</h3><p>Track pipeline value, forecast closings, and see expected commission per agent and across the brokerage, in AED.</p></article>
+        <article><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><h3>Automatic follow-ups</h3><p>Set reminders for follow-ups, document requests, and new listings, so leads do not go cold.</p></article>
+        <article><span class="feature-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 7h6M9 11h6M9 15h4"/></svg></span><h3>Roles and audit trail</h3><p>Control who sees each lead and listing. See who changed what.</p></article>
+      </div>
+    </section>
+
+    <section class="how-it-works section-frame" id="how-it-works">
+      <div class="process-heading">
+        <p class="kicker">A clear path from enquiry to commission</p>
+        <h2>Three steps.<br><span class="accent">One connected deal.</span></h2>
+      </div>
+      <ol class="process-grid">
+        <li class="process-step"><span class="process-number">01 / CAPTURE</span><h3>Record enquiries</h3><p>Track each enquiry with its listing and client in one pipeline.</p></li>
+        <li class="process-step"><span class="process-number">02 / FOLLOW UP</span><h3>Manage next steps</h3><p>Record viewings and offers. Set reminders for follow-ups and documents.</p></li>
+        <li class="process-step"><span class="process-number">03 / CLOSE</span><h3>Track completed deals</h3><p>Update deal status and keep expected commission in view.</p></li>
+      </ol>
+      <p class="market-note"><span>Based in Dubai</span>RivetCRM is based in Business Bay. Contact us to confirm the integrations available for your brokerage. <a class="underlink" href="#contact">Contact us <span aria-hidden="true">&rarr;</span></a></p>
+    </section>
+
+    <section class="integrations section-frame" id="integrations">
+      <div class="integration-copy">
+        <p class="kicker">Integrations</p>
+        <h2>Check your tools <span class="accent">before you start.</span></h2>
+      </div>
+      <div class="integration-copy">
+        <p>Solo includes email integration. Contact us to confirm whether your other tools are supported.</p>
+        <p>Integrations not yet confirmed: coming soon.</p>
+        <a class="underlink" href="#contact">Ask about your tools <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="faq section-frame" id="faq">
+      <div class="faq-heading">
+        <p class="kicker">Before you get started</p>
+        <h2>Frequently asked <span class="accent">questions.</span></h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>How much does RivetCRM cost?</summary><p>Solo is free at AED 0. Team early access and founding-member pricing are available by enquiry.</p></details>
+        <details><summary>Who owns my data?</summary><p>Our data ownership, export, and retention terms are not published here yet. Ask us for the current policy before importing customer records.</p></details>
+        <details><summary>How long does setup take?</summary><p>We do not publish a fixed setup estimate yet. Contact us with your brokerage size and workflow needs for a current estimate.</p></details>
+        <details><summary>Does RivetCRM support Arabic?</summary><p>Arabic interface and support availability are not confirmed on this page. Contact us to verify current language coverage.</p></details>
+      </div>
+    </section>
+
+    <section class="pricing section-frame" id="pricing">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">Plans &amp; pricing</p>
+          <h2>Free for solo agents.<br><span class="accent">Teams, early access.</span></h2>
+        </div>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card starter">
+          <div class="price-card-head">
+            <span class="plan-label">ONE AGENT</span>
+            <h3>Solo</h3>
+            <p>Tools to organise contacts and track each listing.</p>
+          </div>
+          <div class="price-card-body">
+            <div class="price"><strong>AED 0</strong><span>per agent / month<br><small>Free plan</small></span></div>
+            <a class="button button-light" href="https://real-estate-crm-bqev.onrender.com/signup">Start free <span aria-hidden="true">&rarr;</span></a>
+            <ul><li>Up to 1,000 contacts</li><li>2 listing pipelines</li><li>Email integration</li><li>Basic commission analytics</li></ul>
+          </div>
+        </article>
+        <article class="price-card">
+          <div class="price-card-head">
+            <span class="plan-label">BROKERAGE PLAN</span>
+            <h3>Team</h3>
+            <p>Get early access and founding-member pricing for your brokerage.</p>
+          </div>
+          <div class="price-card-body">
+            <div class="price"><strong>Early access</strong><span>Founding-member<br><small>pricing by enquiry</small></span></div>
+            <a class="button button-light" href="mailto:contact@rivet-crm.com?subject=Team%20Plan%20Early%20Access">Request early access <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <section class="footer-cta" aria-labelledby="footer-cta-title"><div class="footer-cta-inner section-frame"><h2 id="footer-cta-title">Run your whole pipeline in one place.</h2><a class="button button-dark" href="https://real-estate-crm-bqev.onrender.com/signup">Start free <span aria-hidden="true">&rarr;</span></a></div></section>
+
+  <section class="social-follow" aria-labelledby="social-follow-title"><div class="social-follow-inner section-frame"><p id="social-follow-title">Social media</p><div class="social-follow-icons" role="list" aria-label="Social platforms"><span class="social-icon social-linkedin" role="listitem" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.37V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.36 4.26 5.43v6.31zM5.36 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.14 20.45H3.58V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></span><span class="social-icon" role="listitem" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle class="social-dot" cx="18" cy="6" r="1.3"/></svg></span><span class="social-icon" role="listitem" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4z"/></svg></span><span class="social-icon social-x" role="listitem" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.4l7.3-8.4L1.9 2h6.5l4.5 6.8L18.9 2zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20z"/></svg></span><span class="social-icon" role="listitem" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 7.1a6.8 6.8 0 0 1-4.1-1.4v8.1a6.1 6.1 0 1 1-5.3-6v3.3a2.8 2.8 0 1 0 2 2.7V2h3.3c.2 2.1 1.9 3.8 4.1 4v1.1z"/></svg></span></div></div></section>
+
+  <footer class="site-footer" id="contact"><div class="footer-main section-frame"><div class="footer-brand-area"><a class="brand footer-brand" href="#top" aria-label="RivetCRM home"><img class="footer-lockup" src="brand-lockup-footer.png" alt="RivetCRM" width="760" height="310" loading="lazy"></a><address class="footer-address"><span>Office: 14, Business Center, Opal Tower, Business Bay, Dubai, UAE</span><a href="tel:+971586959334">Phone: +971-58-695-9334</a><a href="mailto:contact@rivet-crm.com">Email: contact@rivet-crm.com</a></address></div><nav class="footer-links" aria-label="Footer navigation"><div><b>Product</b><a href="#engine">Features</a><a href="#integrations">Integrations</a><a href="#pricing">Pricing</a></div><div><b>Company</b><a href="#contact">About</a><a href="#contact">Contact</a><a href="#contact">Status</a></div><div><b>Resources</b><a href="#contact">Docs</a><a href="#contact">API reference</a><a href="#contact">Community</a></div><div><b>Legal</b><a href="#contact">Privacy</a><a href="#contact">Terms</a><a href="#contact">Security</a></div></nav></div><div class="footer-bottom section-frame"><span><span class="copyright-symbol">©</span> 2026 RivetCRM. All rights reserved.</span></div></footer>
+  <button class="message-us" type="button" aria-haspopup="dialog" aria-controls="message-dialog" aria-label="Message RivetCRM">
+    <span>Message us</span>
+  </button>
+  <dialog class="message-dialog" id="message-dialog" aria-labelledby="message-title">
+    <form class="message-form" id="message-form">
+      <div class="message-form-heading">
+        <div>
+          <p class="kicker">RivetCRM</p>
+          <h2 id="message-title">Let’s talk.</h2>
+        </div>
+        <button class="message-close" type="button" aria-label="Close message form">&times;</button>
+      </div>
+      <div class="message-fields">
+        <label>Name<input name="name" type="text" autocomplete="name" required></label>
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+        <label>Brokerage name (optional)<input name="agency" type="text" autocomplete="organization"></label>
+        <label class="message-comments">How can we help?<textarea name="comments" rows="4" maxlength="2000"></textarea></label>
+        <input class="hp" name="hp_check" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      </div>
+      <p class="message-hint">Name plus a phone number or email is enough.</p>
+      <p class="message-status" id="message-status" role="status" aria-live="polite"></p>
+      <button class="button button-orange message-submit" type="submit">Send message <span aria-hidden="true">&rarr;</span></button>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
